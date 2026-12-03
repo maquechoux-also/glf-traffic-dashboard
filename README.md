@@ -27,6 +27,8 @@ Search terms are listed on the page only when every word is on the safe list in 
 
 To run it by hand: Actions → Monthly update → Run workflow.
 
+If the numbers were committed but the publish (`deploy`) job failed, do not re-run the failed job: a re-run leaves two page bundles in one run and fails again. Start a new run instead: Actions → Deploy site → Run workflow.
+
 Locally:
 ```
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
