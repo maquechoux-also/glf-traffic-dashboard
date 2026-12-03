@@ -37,5 +37,22 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # deploy-pages looks the bundle up by name straight away and fails when GitHub's
+      # list does not show it yet (seen 12/3/2026). Wait here until it is listed.
+      # This step never fails the job: after a minute it moves on and lets deploy-pages try.
+      - name: Wait for the bundle to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for try in $(seq 1 30); do
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" --jq .total_count 2>&1 | tail -n 1)
+            case "$count" in
+              ''|*[!0-9]*) echo "Check $try: $count" ;;
+              0) ;;
+              *) echo "Listed on check $try."; sleep 2; exit 0 ;;
+            esac
+            sleep 2
+          done
+          echo "::warning::The page bundle was not listed after a minute. Trying the deploy anyway."
       - id: deployment
         uses: actions/deploy-pages@v4
