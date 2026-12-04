@@ -6,7 +6,7 @@ window.GLF_DATA = {
     "label": "Nov 5 to Nov 30, 2026",
     "days": 26
   },
-  "pulled": "2026-12-03",
+  "pulled": "2026-12-04",
   "how": "Updated automatically on the 4th of each month.",
   "tracking_start": "2026-11-05",
   "totals": {
