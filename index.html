@@ -45,7 +45,7 @@
   th, td { text-align: left; font-weight: 400; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
   thead th { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; white-space: nowrap; }
   td.num, th.num { text-align: right; white-space: nowrap; }
-  td.path { word-break: break-word; }
+  td.path { min-width: 8.5em; overflow-wrap: break-word; }
   tr:last-child td { border-bottom: 0; }
   .glf { font-weight: 800; color: var(--navy); white-space: nowrap; }
   .base { display: block; }
@@ -86,7 +86,6 @@
   .mini .k { font-size: .86rem; color: var(--muted); }
   .sugg h3 { margin: 0 0 6px; font-size: 1rem; color: var(--navy); }
   .sugg ul { margin: 0; padding-left: 1.1em; }
-  #usage td.path { min-width: 8.5em; word-break: normal; overflow-wrap: anywhere; }
   .sugg li { margin: 0 0 8px; }
   .sugg .none { list-style: none; margin-left: -1.1em; }
   .sugg > div { border-top: 4px solid var(--teal); padding-top: 10px; }
@@ -206,6 +205,12 @@
   var n1 = function (v) { return (Math.round(v * 10) / 10).toFixed(1); };
   var n2 = function (v) { return (Math.round(v * 100) / 100).toFixed(2); };
   var pct = function (a, b) { return b ? (a / b) * 100 : null; };
+  // A page address that may break after each slash, not in the middle of a word.
+  var pathCell = function (path) {
+    var td = el('td', 'path');
+    path.split('/').forEach(function (part, i) { if (i) { td.appendChild(document.createTextNode('/')); } if (i > 1) td.insertBefore(document.createElement('wbr'), td.lastChild); td.appendChild(document.createTextNode(part)); });
+    return td;
+  };
 
   var t = D.totals, s = D.search, fullMonth = D.period.days >= 28;
   var chan = function (name) { var c = D.channels.filter(function (x) { return x.channel === name; })[0]; return c ? c.sessions : 0; };
@@ -321,7 +326,7 @@
   });
   $('actions-note').textContent = B.actions_note;
   D.pages.forEach(function (p) {
-    var tr = el('tr'); tr.appendChild(el('td', 'path', p.page));
+    var tr = el('tr'); tr.appendChild(pathCell(p.page));
     tr.appendChild(el('td', 'num', n0(p.views))); tr.appendChild(el('td', 'num', n0(p.users))); $('pages-body').appendChild(tr);
   });
   $('search-sub').textContent = n0(s.clicks) + ' clicks from ' + (s.impressions_rounded ? 'about ' : '') + n0(s.impressions) +
@@ -351,7 +356,7 @@
       { v: phones ? p1(phones.share_pct) : dash, k: 'of visits were on phones' }
     ].forEach(function (x) { var d = el('div'); d.appendChild(el('div', 'v', x.v)); d.appendChild(el('div', 'k', x.k)); $('usage-mini').appendChild(d); });
     C.pages.forEach(function (p) {
-      var tr = el('tr'); tr.appendChild(el('td', 'path', p.page)); tr.appendChild(el('td', 'num', n0(p.visits)));
+      var tr = el('tr'); tr.appendChild(pathCell(p.page)); tr.appendChild(el('td', 'num', n0(p.visits)));
       [p.scroll_pct, p.rage_pct, p.dead_pct, p.quickback_pct].forEach(function (v) { tr.appendChild(el('td', 'num', p1(v))); });
       $('usage-pages').appendChild(tr);
     });
