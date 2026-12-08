@@ -11,6 +11,7 @@ Environment:
     GA4_PROPERTY_ID               digits only (not the G- measurement ID)
     GOOGLE_SERVICE_ACCOUNT_JSON   the service-account key file's contents
     SEARCH_CONSOLE_SITE           optional, default https://www.gracelifefellowship.org/
+    CLARITY_DIR                   optional folder of daily Clarity files, default _clarity/
 """
 import calendar
 import datetime as dt
@@ -217,6 +218,10 @@ def main():
         prev = pull(s, prop, site, pstart, pend, detail=False)
         prev["period"] = {"start": pstart, "end": pend, "label": label(pstart, pend)}
         data["previous"] = prev
+    # Clarity: daily files saved by clarity_pull.py on the clarity-data branch (see README.md, "Clarity").
+    from clarity_month import suggest, summarize
+    data["clarity"] = summarize(os.environ.get("CLARITY_DIR", "") or ROOT / "_clarity", start, end)
+    data["suggestions"] = suggest(data["clarity"])
     if data["totals"]["users"] == 0:
         fail(f"Google Analytics returned zero users for {start} to {end}; data.js was left unchanged.")
     if data["search"]["impressions"] == 0 or not data["queries"]:
@@ -226,7 +231,9 @@ def main():
         "// Written by scripts/pull_data.py. The page reads only this file for GLF's numbers.\n"
         "window.GLF_DATA = " + json.dumps(data, indent=2) + ";\n"
     )
-    print(f"Wrote {OUT.name}: {data['period']['label']}, {data['totals']['users']} users, {data['search']['clicks']} search clicks")
+    c = data["clarity"]
+    print(f"Wrote {OUT.name}: {data['period']['label']}, {data['totals']['users']} users, {data['search']['clicks']} search clicks, "
+          + (f"Clarity {c['days']} of {c['days_in_period']} days" if c else "no Clarity files"))
 
 
 if __name__ == "__main__":

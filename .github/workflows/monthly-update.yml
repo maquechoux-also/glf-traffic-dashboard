@@ -29,6 +29,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Get the daily Clarity files
+        run: |
+          mkdir -p _clarity
+          if git ls-remote --exit-code --heads origin clarity-data >/dev/null; then
+            git fetch --depth=1 origin clarity-data
+            git archive FETCH_HEAD clarity | tar -x --strip-components=1 -C _clarity
+          fi
+          echo "$(ls _clarity | wc -l | tr -d ' ') Clarity day files"
       - name: Pull numbers
         env:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}

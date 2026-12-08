@@ -1,0 +1,59 @@
+name: Clarity daily
+
+# Clarity's API returns only the last 1 to 3 days (10 calls a day), so this saves one day at a time.
+# Files go to the clarity-data branch, not main, so a daily pull never republishes the site.
+# The monthly update reads them from there.
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 06:00 UTC daily (around midnight in Baton Rouge); covers the 24 hours before
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "Only test the token and list Clarity's field names (saves nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: clarity-daily
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Check token and fields
+        if: github.event.inputs.check == 'true'
+        env:
+          CLARITY_API_TOKEN: ${{ secrets.CLARITY_API_TOKEN }}
+        run: python scripts/clarity_pull.py --check
+      - name: Open the clarity-data branch
+        if: github.event.inputs.check != 'true'
+        run: |
+          if git ls-remote --exit-code --heads origin clarity-data >/dev/null; then
+            git fetch --depth=1 origin clarity-data
+            git worktree add -B clarity-data _data FETCH_HEAD
+          else
+            git worktree add --orphan -b clarity-data _data
+          fi
+      - name: Pull the last 24 hours
+        if: github.event.inputs.check != 'true'
+        env:
+          CLARITY_API_TOKEN: ${{ secrets.CLARITY_API_TOKEN }}
+        run: python scripts/clarity_pull.py --out _data/clarity
+      - name: Save
+        if: github.event.inputs.check != 'true'
+        working-directory: _data
+        run: |
+          git add -f clarity   # *.json is ignored repo-wide to keep keys out; these files are totals only
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Clarity: $(ls clarity | tail -n 1 | sed 's/.json//')"
+          git push origin clarity-data

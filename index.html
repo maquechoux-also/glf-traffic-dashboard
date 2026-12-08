@@ -80,6 +80,22 @@
   details li { margin: 6px 0; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   footer { color: var(--muted); font-size: .86rem; }
+  .mini { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .mini > div { border-left: 4px solid var(--blue); padding-left: 10px; }
+  .mini .v { font-size: 1.5rem; font-weight: 800; color: var(--navy); line-height: 1.15; font-variant-numeric: tabular-nums; }
+  .mini .k { font-size: .86rem; color: var(--muted); }
+  .sugg h3 { margin: 0 0 6px; font-size: 1rem; color: var(--navy); }
+  .sugg ul { margin: 0; padding-left: 1.1em; }
+  #usage td.path { min-width: 8.5em; word-break: normal; overflow-wrap: anywhere; }
+  .sugg li { margin: 0 0 8px; }
+  .sugg .none { list-style: none; margin-left: -1.1em; }
+  .sugg > div { border-top: 4px solid var(--teal); padding-top: 10px; }
+  .sugg > div.chg { border-top-color: var(--gold); }
+  .sugg > div.fnd { border-top-color: var(--coral); }
+  dl.terms { margin: 14px 0 0; font-size: .88rem; color: var(--muted); }
+  dl.terms dt { font-weight: 700; color: var(--ink); display: inline; }
+  dl.terms dd { display: inline; margin: 0; }
+  dl.terms dd::after { content: ""; display: block; margin-bottom: 4px; }
 </style>
 </head>
 <body>
@@ -129,6 +145,31 @@
   <section class="panel" id="pages">
     <h2>Most-viewed pages</h2>
     <div class="scroll" tabindex="0" role="region" aria-label="Most-viewed pages"><table><thead><tr><th scope="col">Page</th><th scope="col" class="num">Views</th><th scope="col" class="num">Visitors</th></tr></thead><tbody id="pages-body"></tbody></table></div>
+  </section>
+
+  <section class="panel" id="usage">
+    <h2>How people use the site</h2>
+    <p class="sub" id="usage-sub"></p>
+    <div id="usage-body">
+      <div class="mini" id="usage-mini"></div>
+      <div class="scroll" tabindex="0" role="region" aria-label="How people use each page"><table><thead><tr><th scope="col">Page</th><th scope="col" class="num">Visits</th><th scope="col" class="num">Scrolled</th><th scope="col" class="num">Rage clicks</th><th scope="col" class="num">Dead clicks</th><th scope="col" class="num">Went straight back</th></tr></thead><tbody id="usage-pages"></tbody></table></div>
+      <dl class="terms">
+        <dt>Scrolled:</dt> <dd>how far down the page visitors got, on average.</dd>
+        <dt>Rage clicks:</dt> <dd>share of visits where someone clicked the same spot again and again, usually out of frustration.</dd>
+        <dt>Dead clicks:</dt> <dd>share of visits with a click on something that did nothing.</dd>
+        <dt>Went straight back:</dt> <dd>share of visits where someone opened the page and went back right away.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="panel" id="suggestions">
+    <h2>Suggestions for this month</h2>
+    <p class="sub">Written by fixed rules from the numbers above, so each one names the page and the number behind it. The lines the rules use are Echo Tango's starting points, not published benchmarks.</p>
+    <div class="cols sugg">
+      <div class="wrk"><h3>What is working</h3><ul id="sugg-working"></ul></div>
+      <div class="chg"><h3>What to change</h3><ul id="sugg-change"></ul></div>
+      <div class="fnd"><h3>Help people find things faster</h3><ul id="sugg-faster"></ul></div>
+    </div>
   </section>
 
   <section class="panel" id="search">
@@ -291,6 +332,37 @@
     tr.appendChild(el('td', 'num', n1(q.position))); tr.appendChild(el('td', null, q.by_name ? 'Yes' : 'No')); $('queries-body').appendChild(tr);
   });
 
+  // Clarity: how people use the site, and the suggestions built from it
+  var C = D.clarity, SG = D.suggestions, dash = '\u2013';
+  var p1 = function (v) { return v == null ? dash : Math.round(v) + '%'; };
+  if (!C) {
+    $('usage-sub').textContent = 'Microsoft Clarity numbers start with the first month of daily collection. Until then this section is empty.';
+    $('usage-body').hidden = true; $('suggestions').hidden = true;
+  } else {
+    $('usage-sub').textContent = 'From Microsoft Clarity, which notes how visitors scroll and click. Collected on ' + C.days + ' of the ' + C.days_in_period +
+      ' days in this period' + (C.days < C.days_in_period ? ', so treat it as a sample' : '') + '. Pages with fewer than ' + C.min_page_visits +
+      ' visits are left out. Heatmaps and recordings stay inside Clarity, behind a sign-in, and are never put on this page.';
+    var phones = C.devices.filter(function (d) { return /mobile|phone/i.test(d.device); })[0];
+    [
+      { v: p1(C.site.scroll_pct), k: 'scrolled down, on average' },
+      { v: p1(C.site.quickback_pct), k: 'of visits went straight back' },
+      { v: p1(C.site.rage_pct), k: 'of visits had rage clicks' },
+      { v: p1(C.site.dead_pct), k: 'of visits had dead clicks' },
+      { v: phones ? p1(phones.share_pct) : dash, k: 'of visits were on phones' }
+    ].forEach(function (x) { var d = el('div'); d.appendChild(el('div', 'v', x.v)); d.appendChild(el('div', 'k', x.k)); $('usage-mini').appendChild(d); });
+    C.pages.forEach(function (p) {
+      var tr = el('tr'); tr.appendChild(el('td', 'path', p.page)); tr.appendChild(el('td', 'num', n0(p.visits)));
+      [p.scroll_pct, p.rage_pct, p.dead_pct, p.quickback_pct].forEach(function (v) { tr.appendChild(el('td', 'num', p1(v))); });
+      $('usage-pages').appendChild(tr);
+    });
+    if (!C.pages.length) { var tr0 = el('tr'), td0 = el('td', 'none', 'No page had enough visits to show.'); td0.colSpan = 6; tr0.appendChild(td0); $('usage-pages').appendChild(tr0); }
+    ['working', 'change', 'faster'].forEach(function (k) {
+      var list = (SG && SG[k]) || [];
+      if (!list.length) $('sugg-' + k).appendChild(el('li', 'none', 'Nothing stood out this month.'));
+      list.forEach(function (x) { $('sugg-' + k).appendChild(el('li', null, x.text)); });
+    });
+  }
+
   // Research context
   var cs = src(B.context.source), rs = $('research-sub');
   rs.appendChild(document.createTextNode('From '));
@@ -310,7 +382,8 @@
     'Grace Life numbers: Google Analytics and Google Search Console, ' + D.period.label + ', gathered ' + new Date(D.pulled + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + '. ' + D.how,
     'An engaged visit lasted longer than 10 seconds, viewed two or more pages, or included one of the key actions Google is set to count.',
     'Search Console runs two to three days behind, so the last days of a period can read low at first.',
-    'Not included: numbers from other tools, welcome-gift counts, completed gifts and submitted visitor cards.',
+    'How people use the site: Microsoft Clarity, pulled once a day and added up for the period. Clarity counts visits a little differently from Google Analytics, so the two will not match exactly.',
+    'Not included: welcome-gift counts, completed gifts and submitted visitor cards.',
     'Baselines were each checked against their source on ' + new Date(B.checked + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) + '. Sources:'
   ];
   notes.forEach(function (x) { $('notes-list').appendChild(el('li', null, x)); });
