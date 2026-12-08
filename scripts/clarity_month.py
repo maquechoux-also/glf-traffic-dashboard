@@ -2,8 +2,9 @@
 """Add up a month of daily Clarity files (from clarity_pull.py) and write plain-language suggestions.
 
 Counts are added; percentages and averages are weighted by the visits they describe.
-Field names are matched loosely (case and spacing ignored) because Clarity documents
-only a sample of its reply; anything it does not send stays None and is not shown.
+Field names are matched loosely (case and spacing ignored). The whole-site names were read
+from a live reply on 12/8/2026; the per-page reply was not yet seen then. Anything Clarity
+does not send stays None and is shown as a dash.
 
     python scripts/clarity_month.py <folder> 2026-12-01 2026-12-31   # prints the summary and suggestions
 """
@@ -127,7 +128,13 @@ def summarize(folder, start, end):
         day = json.loads(p.read_text())
         add_call(day.get("site", []), lambda r: "all", site)
         add_call(day.get("url", []), lambda r: page_key(text_field(r, "url")), pages)
-        add_call(day.get("device", []), lambda r: text_field(r, "device") or None, devices)
+        # The whole-site reply lists devices as metric "Device", rows {name, sessionsCount} (seen 12/8/2026).
+        for m in day.get("site", []):
+            if isinstance(m, dict) and norm(m.get("metricName", "")) == "device":
+                for row in m.get("information") or []:
+                    name, count = text_field(row, "name"), field(row, "sessionsCount")
+                    if name and count:
+                        devices.setdefault(name, Acc()).visits += count
     names = ["scroll_pct", "active_seconds", *PCT_METRICS]
     s = site.get("all", Acc())
     total_dev = sum(a.visits for a in devices.values())
