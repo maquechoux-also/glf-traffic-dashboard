@@ -11,7 +11,7 @@ Live: https://maquechoux-also.github.io/glf-traffic-dashboard/
 | `data.js` | Grace Life's numbers for one period. Written by `scripts/pull_data.py`. |
 | `benchmarks.js` | The published baselines, each with its source and the group it describes. Edited by hand. |
 | `scripts/pull_data.py` | Read-only pull from Google Analytics (GA4) and Search Console. |
-| `scripts/clarity_pull.py` | Read-only daily pull from Microsoft Clarity (whole site, by page, by device). |
+| `scripts/clarity_pull.py` | Read-only daily pull from Microsoft Clarity (whole site and by page). |
 | `scripts/clarity_month.py` | Adds up a month of Clarity days and writes the suggestions. Called by `pull_data.py`. |
 | `scripts/test_clarity.py` | Checks the Clarity scripts on made-up numbers. |
 | `.github/workflows/clarity-daily.yml` | Runs the Clarity pull every day and saves it to the `clarity-data` branch. |
@@ -41,7 +41,7 @@ GA4_PROPERTY_ID=... GOOGLE_SERVICE_ACCOUNT_JSON="$(cat /path/to/key.json)" .venv
 
 ## Clarity
 Microsoft Clarity (project `z91vu2ulcx`) shows how people scroll and click. Its export API returns only the last 1 to 3 days and allows 10 calls a day, so:
-- `Clarity daily` runs at 06:00 UTC, makes 3 calls for the last 24 hours and saves `clarity/YYYY-MM-DD.json` on the `clarity-data` branch. That branch is never published as the site, but like every branch here it is public. Addresses are cut to their path (other websites to their host) before saving, so no query string is kept.
+- `Clarity daily` runs at 06:00 UTC, makes 2 calls for the last 24 hours and saves `clarity/YYYY-MM-DD.json` on the `clarity-data` branch. That branch is never published as the site, but like every branch here it is public. Addresses are cut to their path (other websites to their host) before saving, so no query string is kept.
 - `Monthly update` reads that month's files, adds them up (percentages weighted by visits) and writes `clarity` and `suggestions` into `data.js`. The page shows how many days were collected. A missed day is simply missing; it cannot be pulled later.
 - Suggestions come from fixed rules and thresholds in `scripts/clarity_month.py`. The thresholds are Echo Tango's starting points, not benchmarks; change them there.
 - Heatmaps and recordings cannot be exported and never go on the page. Look at them in Clarity.

@@ -29,7 +29,8 @@ def day(main_visits, main_scroll, main_rage, main_quickback):
     url = lambda p: f"https://www.gracelifefellowship.org{p}?utm=x"  # noqa: E731
     return {
         "site": [metric("Traffic", [{"totalSessionCount": str(main_visits + 100)}]),
-                 metric("Rage Click Count", [{"sessionsCount": str(main_visits + 100), "sessionsWithMetricPercentage": 1.0}])],
+                 metric("RageClickCount", [{"sessionsCount": str(main_visits + 100), "sessionsWithMetricPercentage": 1.0}]),
+                 metric("Device", [{"name": "Mobile", "sessionsCount": "150"}, {"name": "PC", "sessionsCount": "50"}])],
         "url": [
             metric("Traffic", [{"Url": url("/media/main"), "totalSessionCount": str(main_visits)},
                                {"Url": url("/"), "totalSessionCount": "100"},
@@ -41,8 +42,6 @@ def day(main_visits, main_scroll, main_rage, main_quickback):
             metric("Quickback Click", [{"Url": url("/media/main"), "sessionsWithMetricPercentage": main_quickback},
                                        {"Url": url("/"), "sessionsWithMetricPercentage": 2}]),
         ],
-        "device": [metric("Traffic", [{"Device": "Mobile", "totalSessionCount": "150"},
-                                      {"Device": "PC", "totalSessionCount": "50"}])],
     }
 
 

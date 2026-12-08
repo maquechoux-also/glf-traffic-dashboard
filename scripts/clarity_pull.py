@@ -2,8 +2,8 @@
 """Pull one day of Microsoft Clarity totals and save them for the monthly roll-up.
 
 Clarity's Data Export API returns only the last 1 to 3 days and allows 10 calls a project
-per day, so a month has to be built from daily pulls. This script makes three calls
-(whole site, by page, by device) for the last 24 hours and writes one file per day.
+per day, so a month has to be built from daily pulls. This script makes two calls
+(whole site, which includes the device split, and by page) for the last 24 hours and writes one file per day.
 
 Read-only against Clarity. Totals only: Clarity's export holds no recordings or per-visitor data.
 Every web address is cut to its path (or, for other websites, to the host) before saving,
@@ -25,7 +25,7 @@ from urllib.parse import urlsplit
 API = "https://www.clarity.ms/export-data/api/v1/project-live-insights"
 SITE_HOSTS = {"gracelifefellowship.org", "www.gracelifefellowship.org"}
 # name in the saved file -> extra query parameters
-CALLS = [("site", {}), ("url", {"dimension1": "URL"}), ("device", {"dimension1": "Device"})]
+CALLS = [("site", {}), ("url", {"dimension1": "URL"})]
 
 
 def fail(msg):
