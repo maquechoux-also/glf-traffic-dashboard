@@ -5,3 +5,4 @@ __pycache__/
 *.json
 *.key
 .env
+_clarity/

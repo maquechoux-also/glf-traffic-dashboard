@@ -10,7 +10,8 @@ Public one-page traffic report for Grace Life Fellowship elders and staff. Echo 
 
 ## Rules
 - Totals only. No names, emails, phone numbers, form entries or anything else about a person, in any file or commit.
-- No secrets in the repo: the Google key and the GA4 property ID live in GitHub Actions secrets. Never print or commit them.
+- No secrets in the repo: the Google key, the GA4 property ID and the Clarity token (`CLARITY_API_TOKEN`) live in GitHub Actions secrets. Never print or commit them.
+- Clarity: totals by page and device only. Recordings, heatmap images, session IDs and query strings never go in the repo or on the page.
 - Never guess a number. GLF figures come from `scripts/pull_data.py` or a dated manual read; every baseline in `benchmarks.js` names its source, year, sample and the group it describes.
 - The page is `noindex`. Keep it that way. That hides only the page from search engines; the repo and its data files are public.
 - Search terms are published only when every word is in `SAFE_WORDS` in `scripts/pull_data.py`, so a search that names a person never reaches the page. Add words to that list with care.
@@ -22,5 +23,6 @@ Public one-page traffic report for Grace Life Fellowship elders and staff. Echo 
 
 ## Checks
 - `node -e "global.window={};require('./data.js');require('./benchmarks.js')"`
-- `python3 -m py_compile scripts/pull_data.py`
+- `python3 -m py_compile scripts/*.py`
+- `python3 scripts/test_clarity.py`
 - Open `index.html` in a browser at desktop and phone width.
