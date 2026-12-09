@@ -1,0 +1,2335 @@
+{
+ "day": "2026-12-09",
+ "pulled_at": "2026-12-09T14:08Z",
+ "hours": 24,
+ "site": [
+  {
+   "metricName": "DeadClickCount",
+   "information": [
+    {
+     "sessionsCount": 90,
+     "sessionsWithMetricPercentage": 10,
+     "sessionsWithoutMetricPercentage": 90,
+     "pagesViews": 9,
+     "subTotal": 18
+    }
+   ]
+  },
+  {
+   "metricName": "ExcessiveScroll",
+   "information": [
+    {
+     "sessionsCount": 90,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0
+    }
+   ]
+  },
+  {
+   "metricName": "RageClickCount",
+   "information": [
+    {
+     "sessionsCount": 90,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0
+    }
+   ]
+  },
+  {
+   "metricName": "QuickbackClick",
+   "information": [
+    {
+     "sessionsCount": 90,
+     "sessionsWithMetricPercentage": 11.11,
+     "sessionsWithoutMetricPercentage": 88.89,
+     "pagesViews": 15,
+     "subTotal": 15
+    }
+   ]
+  },
+  {
+   "metricName": "ScriptErrorCount",
+   "information": [
+    {
+     "sessionsCount": 90,
+     "sessionsWithMetricPercentage": 2.22,
+     "sessionsWithoutMetricPercentage": 97.78,
+     "pagesViews": 2,
+     "subTotal": 8
+    }
+   ]
+  },
+  {
+   "metricName": "ErrorClickCount",
+   "information": [
+    {
+     "sessionsCount": 90,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0
+    }
+   ]
+  },
+  {
+   "metricName": "ScrollDepth",
+   "information": [
+    {
+     "averageScrollDepth": 48.27
+    }
+   ]
+  },
+  {
+   "metricName": "Traffic",
+   "information": [
+    {
+     "totalSessionCount": 90,
+     "totalBotSessionCount": 22,
+     "distinctUserCount": 67,
+     "pagesPerSessionPercentage": 1.788888888888889
+    }
+   ]
+  },
+  {
+   "metricName": "EngagementTime",
+   "information": [
+    {
+     "totalTime": 304,
+     "activeTime": 176
+    }
+   ]
+  },
+  {
+   "metricName": "Browser",
+   "information": [
+    {
+     "name": "MobileSafari",
+     "sessionsCount": 53
+    },
+    {
+     "name": "Chrome",
+     "sessionsCount": 15
+    },
+    {
+     "name": "ChromeMobile",
+     "sessionsCount": 10
+    },
+    {
+     "name": "Safari",
+     "sessionsCount": 4
+    },
+    {
+     "name": "Edge",
+     "sessionsCount": 4
+    },
+    {
+     "name": "Other",
+     "sessionsCount": 2
+    },
+    {
+     "name": "Firefox",
+     "sessionsCount": 2
+    }
+   ]
+  },
+  {
+   "metricName": "Device",
+   "information": [
+    {
+     "name": "Mobile",
+     "sessionsCount": 64
+    },
+    {
+     "name": "PC",
+     "sessionsCount": 25
+    },
+    {
+     "name": "Tablet",
+     "sessionsCount": 1
+    }
+   ]
+  },
+  {
+   "metricName": "OS",
+   "information": [
+    {
+     "name": "IOS",
+     "sessionsCount": 58
+    },
+    {
+     "name": "Windows",
+     "sessionsCount": 18
+    },
+    {
+     "name": "Android",
+     "sessionsCount": 7
+    },
+    {
+     "name": "MacOSX",
+     "sessionsCount": 5
+    },
+    {
+     "name": "Linux",
+     "sessionsCount": 2
+    }
+   ]
+  },
+  {
+   "metricName": "Country",
+   "information": [
+    {
+     "name": "United States",
+     "sessionsCount": 80
+    },
+    {
+     "name": "Nigeria",
+     "sessionsCount": 5
+    },
+    {
+     "name": "Korea, Republic of",
+     "sessionsCount": 2
+    },
+    {
+     "name": "Philippines",
+     "sessionsCount": 1
+    },
+    {
+     "name": "Singapore",
+     "sessionsCount": 1
+    },
+    {
+     "name": "France",
+     "sessionsCount": 1
+    }
+   ]
+  },
+  {
+   "metricName": "PageTitle",
+   "information": [
+    {
+     "name": "Grace Life Fellowship | Church in Baton Rouge, LA",
+     "sessionsCount": 29
+    },
+    {
+     "name": "Give | Grace Life Fellowship",
+     "sessionsCount": 11
+    },
+    {
+     "name": "Grace Life Media",
+     "sessionsCount": 11
+    },
+    {
+     "name": "Grace Life Preschool",
+     "sessionsCount": 11
+    },
+    {
+     "name": "About Grace Life",
+     "sessionsCount": 10
+    },
+    {
+     "name": "Sermon Archive | Grace Life Fellowship",
+     "sessionsCount": 10
+    },
+    {
+     "name": "Events | Grace Life Fellowship",
+     "sessionsCount": 8
+    },
+    {
+     "name": "Staff & Elders | Grace Life Fellowship",
+     "sessionsCount": 6
+    },
+    {
+     "name": "Connect | Grace Life Fellowship",
+     "sessionsCount": 4
+    },
+    {
+     "name": "Grace Christian Counseling",
+     "sessionsCount": 4
+    }
+   ]
+  },
+  {
+   "metricName": "ReferrerUrl",
+   "information": [
+    {
+     "name": "www.gracelifefellowship.org",
+     "sessionsCount": 40
+    },
+    {
+     "name": "www.google.com",
+     "sessionsCount": 23
+    },
+    {
+     "name": "t.co",
+     "sessionsCount": 2
+    },
+    {
+     "name": "forms.ministryforms.net",
+     "sessionsCount": 1
+    },
+    {
+     "name": "www.bing.com",
+     "sessionsCount": 1
+    }
+   ]
+  },
+  {
+   "metricName": "PopularPages",
+   "information": [
+    {
+     "url": "/",
+     "visitsCount": 29
+    },
+    {
+     "url": "/community/grace-life-preschool",
+     "visitsCount": 11
+    },
+    {
+     "url": "/give",
+     "visitsCount": 11
+    },
+    {
+     "url": "/media/main",
+     "visitsCount": 11
+    },
+    {
+     "url": "/about",
+     "visitsCount": 10
+    },
+    {
+     "url": "/media/media-library",
+     "visitsCount": 10
+    },
+    {
+     "url": "/events",
+     "visitsCount": 8
+    },
+    {
+     "url": "/staff",
+     "visitsCount": 6
+    },
+    {
+     "url": "/community/grace-christian-counseling",
+     "visitsCount": 4
+    },
+    {
+     "url": "/connect/connect",
+     "visitsCount": 4
+    }
+   ]
+  }
+ ],
+ "url": [
+  {
+   "metricName": "DeadClickCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 50,
+     "sessionsWithoutMetricPercentage": 50,
+     "pagesViews": 1,
+     "subTotal": 4,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 9.09,
+     "sessionsWithoutMetricPercentage": 90.91,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 25,
+     "sessionsWithoutMetricPercentage": 75,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resources/videos"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "sessionsCount": 8,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "sessionsCount": 6,
+     "sessionsWithMetricPercentage": 33.33,
+     "sessionsWithoutMetricPercentage": 66.67,
+     "pagesViews": 2,
+     "subTotal": 6,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 9.09,
+     "sessionsWithoutMetricPercentage": 90.91,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 27,
+     "sessionsWithMetricPercentage": 11.11,
+     "sessionsWithoutMetricPercentage": 88.89,
+     "pagesViews": 3,
+     "subTotal": 5,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "ExcessiveScroll",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resources/videos"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "sessionsCount": 8,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "sessionsCount": 6,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 27,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "RageClickCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resources/videos"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "sessionsCount": 8,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "sessionsCount": 6,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 27,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "QuickbackClick",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 25,
+     "sessionsWithoutMetricPercentage": 75,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 20,
+     "sessionsWithoutMetricPercentage": 80,
+     "pagesViews": 2,
+     "subTotal": 2,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 10,
+     "sessionsWithoutMetricPercentage": 90,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 9.09,
+     "sessionsWithoutMetricPercentage": 90.91,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resources/videos"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "sessionsCount": 8,
+     "sessionsWithMetricPercentage": 12.5,
+     "sessionsWithoutMetricPercentage": 87.5,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "sessionsCount": 6,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 9.09,
+     "sessionsWithoutMetricPercentage": 90.91,
+     "pagesViews": 2,
+     "subTotal": 2,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 27,
+     "sessionsWithMetricPercentage": 18.52,
+     "sessionsWithoutMetricPercentage": 81.48,
+     "pagesViews": 5,
+     "subTotal": 5,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "ScriptErrorCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resources/videos"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "sessionsCount": 8,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "sessionsCount": 6,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 18.18,
+     "sessionsWithoutMetricPercentage": 81.82,
+     "pagesViews": 2,
+     "subTotal": 8,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 27,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "ErrorClickCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "sessionsCount": 10,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resources/videos"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "sessionsCount": 8,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "sessionsCount": 6,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 27,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "ScrollDepth",
+   "information": [
+    {
+     "averageScrollDepth": 94,
+     "Url": "/messages"
+    },
+    {
+     "averageScrollDepth": 36,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "averageScrollDepth": 67.4,
+     "Url": "/connect/connect"
+    },
+    {
+     "averageScrollDepth": 42,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "averageScrollDepth": 43,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "averageScrollDepth": 74.57,
+     "Url": "/media/media-library"
+    },
+    {
+     "averageScrollDepth": 22,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "averageScrollDepth": 43,
+     "Url": "/about"
+    },
+    {
+     "averageScrollDepth": 100,
+     "Url": "/gcc"
+    },
+    {
+     "averageScrollDepth": 25,
+     "Url": "/community/community"
+    },
+    {
+     "averageScrollDepth": 25.5,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "averageScrollDepth": 50,
+     "Url": "/about"
+    },
+    {
+     "averageScrollDepth": 50,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "averageScrollDepth": 59.79,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "averageScrollDepth": 51.2,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "averageScrollDepth": 76,
+     "Url": "/resources/videos"
+    },
+    {
+     "averageScrollDepth": 32,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "averageScrollDepth": 55.33,
+     "Url": "/events"
+    },
+    {
+     "averageScrollDepth": 89,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "averageScrollDepth": 38,
+     "Url": "/staff"
+    },
+    {
+     "averageScrollDepth": 38.67,
+     "Url": "/media/main"
+    },
+    {
+     "averageScrollDepth": 19,
+     "Url": "/"
+    },
+    {
+     "averageScrollDepth": 100,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "averageScrollDepth": 4,
+     "Url": "/media/devotionals"
+    },
+    {
+     "averageScrollDepth": 58.54,
+     "Url": "/give"
+    },
+    {
+     "averageScrollDepth": 31,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "averageScrollDepth": 52,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "averageScrollDepth": 22.27,
+     "Url": "/"
+    },
+    {
+     "averageScrollDepth": 61,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "averageScrollDepth": 45,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "Traffic",
+   "information": [
+    {
+     "totalSessionCount": 0,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 0,
+     "pagesPerSessionPercentage": null,
+     "Url": "/devotionals/time-to-confess"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 3,
+     "Url": "/messages"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "totalSessionCount": 4,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 3,
+     "pagesPerSessionPercentage": 3.75,
+     "Url": "/connect/connect"
+    },
+    {
+     "totalSessionCount": 3,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 1.3333333333333333,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "totalSessionCount": 10,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 5,
+     "pagesPerSessionPercentage": 2.7,
+     "Url": "/media/media-library"
+    },
+    {
+     "totalSessionCount": 0,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 0,
+     "pagesPerSessionPercentage": null,
+     "Url": "/Give"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 4,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 8,
+     "Url": "/about"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 3,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/gcc"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/community/community"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 4,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "totalSessionCount": 10,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 9,
+     "pagesPerSessionPercentage": 4.1,
+     "Url": "/about"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "totalSessionCount": 11,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 8,
+     "pagesPerSessionPercentage": 1.4545454545454546,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "totalSessionCount": 0,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 0,
+     "pagesPerSessionPercentage": null,
+     "Url": "/devotionals/fear-less"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 2,
+     "Url": "/resources/videos"
+    },
+    {
+     "totalSessionCount": 4,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 4,
+     "pagesPerSessionPercentage": 2.5,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 8,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "totalSessionCount": 8,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 6,
+     "pagesPerSessionPercentage": 3.125,
+     "Url": "/events"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 4.5,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "totalSessionCount": 6,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 5,
+     "pagesPerSessionPercentage": 2.5,
+     "Url": "/staff"
+    },
+    {
+     "totalSessionCount": 11,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 9,
+     "pagesPerSessionPercentage": 3.090909090909091,
+     "Url": "/media/main"
+    },
+    {
+     "totalSessionCount": 0,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 0,
+     "pagesPerSessionPercentage": null,
+     "Url": "/media/radio"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 1.5,
+     "Url": "/"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 6,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/media/devotionals"
+    },
+    {
+     "totalSessionCount": 11,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 9,
+     "pagesPerSessionPercentage": 1.8181818181818181,
+     "Url": "/give"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 8,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "totalSessionCount": 27,
+     "totalBotSessionCount": 7,
+     "distinctUserCount": 23,
+     "pagesPerSessionPercentage": 2.2962962962962963,
+     "Url": "/"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 2,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "totalSessionCount": 0,
+     "totalBotSessionCount": 2,
+     "distinctUserCount": 0,
+     "pagesPerSessionPercentage": null,
+     "Url": "/devotionals/the-cure-for-hurt"
+    },
+    {
+     "totalSessionCount": 0,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 0,
+     "pagesPerSessionPercentage": null,
+     "Url": "/media/media-library"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  },
+  {
+   "metricName": "EngagementTime",
+   "information": [
+    {
+     "totalTime": 26,
+     "activeTime": 8,
+     "Url": "/messages"
+    },
+    {
+     "totalTime": 42,
+     "activeTime": 42,
+     "Url": "/devotionals/what-does-christ-is-your-life-actually-mean"
+    },
+    {
+     "totalTime": 13,
+     "activeTime": 13,
+     "Url": "/connect/connect"
+    },
+    {
+     "totalTime": 67,
+     "activeTime": 66,
+     "Url": "/devotionals/does-god-still-love-me-in-the-middle-of-my-struggle"
+    },
+    {
+     "totalTime": 209,
+     "activeTime": 209,
+     "Url": "/devotionals/how-do-i-truly-rest-during-a-busy-season"
+    },
+    {
+     "totalTime": 933,
+     "activeTime": 667,
+     "Url": "/media/media-library"
+    },
+    {
+     "totalTime": 502,
+     "activeTime": 13,
+     "Url": "/messages/joy-begins-with-identity"
+    },
+    {
+     "totalTime": 26,
+     "activeTime": 25,
+     "Url": "/about"
+    },
+    {
+     "totalTime": 4,
+     "activeTime": 4,
+     "Url": "/gcc"
+    },
+    {
+     "totalTime": 0,
+     "activeTime": 0,
+     "Url": "/community/community"
+    },
+    {
+     "totalTime": 1720,
+     "activeTime": 1660,
+     "Url": "/messages/where-joy-is-found"
+    },
+    {
+     "totalTime": 137,
+     "activeTime": 46,
+     "Url": "/about"
+    },
+    {
+     "totalTime": 309,
+     "activeTime": 10,
+     "Url": "/devotionals/everyone-sins-but-not-everyone-is-a-sinner"
+    },
+    {
+     "totalTime": 269,
+     "activeTime": 83,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "totalTime": 611,
+     "activeTime": 89,
+     "Url": "/resources/videos"
+    },
+    {
+     "totalTime": 174,
+     "activeTime": 14,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "totalTime": 12,
+     "activeTime": 12,
+     "Url": "/messages/we-know-him-because-he-knows-us"
+    },
+    {
+     "totalTime": 40,
+     "activeTime": 40,
+     "Url": "/events"
+    },
+    {
+     "totalTime": 258,
+     "activeTime": 94,
+     "Url": "/connect/ministries/women"
+    },
+    {
+     "totalTime": 70,
+     "activeTime": 14,
+     "Url": "/staff"
+    },
+    {
+     "totalTime": 399,
+     "activeTime": 287,
+     "Url": "/media/main"
+    },
+    {
+     "totalTime": 21,
+     "activeTime": 19,
+     "Url": "/"
+    },
+    {
+     "totalTime": 12,
+     "activeTime": 10,
+     "Url": "/new-here/meet-our-team"
+    },
+    {
+     "totalTime": 7,
+     "activeTime": 7,
+     "Url": "/media/devotionals"
+    },
+    {
+     "totalTime": 95,
+     "activeTime": 41,
+     "Url": "/give"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "totalTime": 15,
+     "activeTime": 15,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "totalTime": 47,
+     "activeTime": 33,
+     "Url": "/"
+    },
+    {
+     "totalTime": 347,
+     "activeTime": 28,
+     "Url": "/resource-pages/meet-our-pastor"
+    },
+    {
+     "totalTime": 305,
+     "activeTime": 0,
+     "Url": "/devotionals/does-god-expect-me-to-be-thankful-for-everything"
+    }
+   ]
+  }
+ ]
+}
