@@ -1,0 +1,2553 @@
+{
+ "day": "2027-01-01",
+ "pulled_at": "2027-01-01T14:32Z",
+ "hours": 24,
+ "site": [
+  {
+   "metricName": "DeadClickCount",
+   "information": [
+    {
+     "sessionsCount": 79,
+     "sessionsWithMetricPercentage": 17.72,
+     "sessionsWithoutMetricPercentage": 82.28,
+     "pagesViews": 14,
+     "subTotal": 46
+    }
+   ]
+  },
+  {
+   "metricName": "ExcessiveScroll",
+   "information": [
+    {
+     "sessionsCount": 79,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0
+    }
+   ]
+  },
+  {
+   "metricName": "RageClickCount",
+   "information": [
+    {
+     "sessionsCount": 79,
+     "sessionsWithMetricPercentage": 1.27,
+     "sessionsWithoutMetricPercentage": 98.73,
+     "pagesViews": 1,
+     "subTotal": 2
+    }
+   ]
+  },
+  {
+   "metricName": "QuickbackClick",
+   "information": [
+    {
+     "sessionsCount": 79,
+     "sessionsWithMetricPercentage": 16.46,
+     "sessionsWithoutMetricPercentage": 83.53999999999999,
+     "pagesViews": 18,
+     "subTotal": 18
+    }
+   ]
+  },
+  {
+   "metricName": "ScriptErrorCount",
+   "information": [
+    {
+     "sessionsCount": 79,
+     "sessionsWithMetricPercentage": 7.59,
+     "sessionsWithoutMetricPercentage": 92.41,
+     "pagesViews": 6,
+     "subTotal": 27
+    }
+   ]
+  },
+  {
+   "metricName": "ErrorClickCount",
+   "information": [
+    {
+     "sessionsCount": 79,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0
+    }
+   ]
+  },
+  {
+   "metricName": "ScrollDepth",
+   "information": [
+    {
+     "averageScrollDepth": 42.65
+    }
+   ]
+  },
+  {
+   "metricName": "Traffic",
+   "information": [
+    {
+     "totalSessionCount": 79,
+     "totalBotSessionCount": 10,
+     "distinctUserCount": 67,
+     "pagesPerSessionPercentage": 1.8101265822784811
+    }
+   ]
+  },
+  {
+   "metricName": "EngagementTime",
+   "information": [
+    {
+     "totalTime": 164,
+     "activeTime": 123
+    }
+   ]
+  },
+  {
+   "metricName": "Browser",
+   "information": [
+    {
+     "name": "MobileSafari",
+     "sessionsCount": 38
+    },
+    {
+     "name": "Chrome",
+     "sessionsCount": 22
+    },
+    {
+     "name": "ChromeMobile",
+     "sessionsCount": 9
+    },
+    {
+     "name": "Safari",
+     "sessionsCount": 7
+    },
+    {
+     "name": "GoogleApp",
+     "sessionsCount": 1
+    },
+    {
+     "name": "Edge",
+     "sessionsCount": 1
+    },
+    {
+     "name": "FirefoxMobile",
+     "sessionsCount": 1
+    }
+   ]
+  },
+  {
+   "metricName": "Device",
+   "information": [
+    {
+     "name": "Mobile",
+     "sessionsCount": 46
+    },
+    {
+     "name": "PC",
+     "sessionsCount": 30
+    },
+    {
+     "name": "Tablet",
+     "sessionsCount": 3
+    }
+   ]
+  },
+  {
+   "metricName": "OS",
+   "information": [
+    {
+     "name": "IOS",
+     "sessionsCount": 43
+    },
+    {
+     "name": "Windows",
+     "sessionsCount": 17
+    },
+    {
+     "name": "MacOSX",
+     "sessionsCount": 10
+    },
+    {
+     "name": "Android",
+     "sessionsCount": 6
+    },
+    {
+     "name": "Linux",
+     "sessionsCount": 3
+    }
+   ]
+  },
+  {
+   "metricName": "Country",
+   "information": [
+    {
+     "name": "United States",
+     "sessionsCount": 67
+    },
+    {
+     "name": "Japan",
+     "sessionsCount": 4
+    },
+    {
+     "name": "Singapore",
+     "sessionsCount": 2
+    },
+    {
+     "name": "Hong Kong",
+     "sessionsCount": 1
+    },
+    {
+     "name": "United Kingdom",
+     "sessionsCount": 1
+    },
+    {
+     "name": "Brazil",
+     "sessionsCount": 1
+    },
+    {
+     "name": "Canada",
+     "sessionsCount": 1
+    },
+    {
+     "name": "France",
+     "sessionsCount": 1
+    },
+    {
+     "name": "Germany",
+     "sessionsCount": 1
+    }
+   ]
+  },
+  {
+   "metricName": "PageTitle",
+   "information": [
+    {
+     "name": "Grace Life Fellowship | Church in Baton Rouge, LA",
+     "sessionsCount": 33
+    },
+    {
+     "name": "Give | Grace Life Fellowship",
+     "sessionsCount": 18
+    },
+    {
+     "name": "Events | Grace Life Fellowship",
+     "sessionsCount": 11
+    },
+    {
+     "name": "Why did Jesus say it's better to give than to receive? - Grace Life Fellowship",
+     "sessionsCount": 7
+    },
+    {
+     "name": "Grace Life Media",
+     "sessionsCount": 5
+    },
+    {
+     "name": "Sermon Archive | Grace Life Fellowship",
+     "sessionsCount": 5
+    },
+    {
+     "name": "About Grace Life",
+     "sessionsCount": 4
+    },
+    {
+     "name": "Staff & Elders | Grace Life Fellowship",
+     "sessionsCount": 4
+    },
+    {
+     "name": "Elective Hour | Grace Life Fellowship",
+     "sessionsCount": 3
+    },
+    {
+     "name": "Grace Christian Counseling",
+     "sessionsCount": 3
+    }
+   ]
+  },
+  {
+   "metricName": "ReferrerUrl",
+   "information": [
+    {
+     "name": "www.gracelifefellowship.org",
+     "sessionsCount": 33
+    },
+    {
+     "name": "www.google.com",
+     "sessionsCount": 12
+    },
+    {
+     "name": "com.google.android.gm",
+     "sessionsCount": 1
+    }
+   ]
+  },
+  {
+   "metricName": "PopularPages",
+   "information": [
+    {
+     "url": "/",
+     "visitsCount": 33
+    },
+    {
+     "url": "/give",
+     "visitsCount": 18
+    },
+    {
+     "url": "/events",
+     "visitsCount": 11
+    },
+    {
+     "url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive",
+     "visitsCount": 7
+    },
+    {
+     "url": "/media/main",
+     "visitsCount": 5
+    },
+    {
+     "url": "/media/media-library",
+     "visitsCount": 5
+    },
+    {
+     "url": "/about",
+     "visitsCount": 4
+    },
+    {
+     "url": "/staff",
+     "visitsCount": 4
+    },
+    {
+     "url": "/community/grace-christian-counseling",
+     "visitsCount": 3
+    },
+    {
+     "url": "/connect/elective-hour",
+     "visitsCount": 3
+    }
+   ]
+  }
+ ],
+ "url": [
+  {
+   "metricName": "DeadClickCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 20,
+     "sessionsWithoutMetricPercentage": 80,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 7,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 50,
+     "sessionsWithoutMetricPercentage": 50,
+     "pagesViews": 2,
+     "subTotal": 13,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 18,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 8,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 33,
+     "sessionsWithMetricPercentage": 27.27,
+     "sessionsWithoutMetricPercentage": 72.73,
+     "pagesViews": 9,
+     "subTotal": 23,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "ExcessiveScroll",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 7,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 18,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 33,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "RageClickCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 7,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 18,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 2,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 33,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "QuickbackClick",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 40,
+     "sessionsWithoutMetricPercentage": 60,
+     "pagesViews": 2,
+     "subTotal": 2,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 25,
+     "sessionsWithoutMetricPercentage": 75,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 7,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 50,
+     "sessionsWithoutMetricPercentage": 50,
+     "pagesViews": 2,
+     "subTotal": 2,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 20,
+     "sessionsWithoutMetricPercentage": 80,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 100,
+     "sessionsWithoutMetricPercentage": 0,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "sessionsCount": 18,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 33.33,
+     "sessionsWithoutMetricPercentage": 66.67,
+     "pagesViews": 1,
+     "subTotal": 1,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 33,
+     "sessionsWithMetricPercentage": 24.24,
+     "sessionsWithoutMetricPercentage": 75.76,
+     "pagesViews": 8,
+     "subTotal": 8,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "ScriptErrorCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 7,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "sessionsCount": 18,
+     "sessionsWithMetricPercentage": 33.33,
+     "sessionsWithoutMetricPercentage": 66.67,
+     "pagesViews": 6,
+     "subTotal": 27,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 33,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "ErrorClickCount",
+   "information": [
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/connect"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/media-library"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/community"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/gcc"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/about"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "sessionsCount": 7,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "sessionsCount": 11,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/events"
+    },
+    {
+     "sessionsCount": 4,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/staff"
+    },
+    {
+     "sessionsCount": 5,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/main"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "sessionsCount": 2,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/media/devotionals"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "sessionsCount": 18,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/give"
+    },
+    {
+     "sessionsCount": 3,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "sessionsCount": 33,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/"
+    },
+    {
+     "sessionsCount": 1,
+     "sessionsWithMetricPercentage": 0,
+     "sessionsWithoutMetricPercentage": 100,
+     "pagesViews": 0,
+     "subTotal": 0,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "ScrollDepth",
+   "information": [
+    {
+     "averageScrollDepth": 23,
+     "Url": "/media/media-library"
+    },
+    {
+     "averageScrollDepth": 100,
+     "Url": "/connect/connect"
+    },
+    {
+     "averageScrollDepth": 78.67,
+     "Url": "/media/media-library"
+    },
+    {
+     "averageScrollDepth": 9,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "averageScrollDepth": 11,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "averageScrollDepth": 32,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "averageScrollDepth": 25,
+     "Url": "/community/community"
+    },
+    {
+     "averageScrollDepth": 100,
+     "Url": "/gcc"
+    },
+    {
+     "averageScrollDepth": 59.4,
+     "Url": "/about"
+    },
+    {
+     "averageScrollDepth": 12,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "averageScrollDepth": 71.67,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "averageScrollDepth": 12,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "averageScrollDepth": 11,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "averageScrollDepth": 15,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "averageScrollDepth": 19,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "averageScrollDepth": 33.5,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "averageScrollDepth": 51,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "averageScrollDepth": 15,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "averageScrollDepth": 71,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "averageScrollDepth": 44.53,
+     "Url": "/events"
+    },
+    {
+     "averageScrollDepth": 26.56,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "averageScrollDepth": 56.83,
+     "Url": "/staff"
+    },
+    {
+     "averageScrollDepth": 37.5,
+     "Url": "/media/main"
+    },
+    {
+     "averageScrollDepth": 13,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "averageScrollDepth": 41,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "averageScrollDepth": 30,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "averageScrollDepth": 97,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "averageScrollDepth": 41,
+     "Url": "/media/devotionals"
+    },
+    {
+     "averageScrollDepth": 96,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "averageScrollDepth": 68.09,
+     "Url": "/give"
+    },
+    {
+     "averageScrollDepth": 82,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "averageScrollDepth": 42,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "averageScrollDepth": 17.1,
+     "Url": "/"
+    },
+    {
+     "averageScrollDepth": 15,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "Traffic",
+   "information": [
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 4,
+     "Url": "/media/media-library"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 5,
+     "Url": "/connect/connect"
+    },
+    {
+     "totalSessionCount": 5,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 4,
+     "pagesPerSessionPercentage": 3,
+     "Url": "/media/media-library"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 5,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/community/community"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/gcc"
+    },
+    {
+     "totalSessionCount": 4,
+     "totalBotSessionCount": 1,
+     "distinctUserCount": 4,
+     "pagesPerSessionPercentage": 7,
+     "Url": "/about"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 14,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 5,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 14,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 14,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 14,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "totalSessionCount": 3,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 2.3333333333333335,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "totalSessionCount": 11,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 9,
+     "pagesPerSessionPercentage": 1.7272727272727273,
+     "Url": "/events"
+    },
+    {
+     "totalSessionCount": 7,
+     "totalBotSessionCount": 2,
+     "distinctUserCount": 7,
+     "pagesPerSessionPercentage": 3.4285714285714284,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "totalSessionCount": 4,
+     "totalBotSessionCount": 2,
+     "distinctUserCount": 4,
+     "pagesPerSessionPercentage": 7,
+     "Url": "/staff"
+    },
+    {
+     "totalSessionCount": 5,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 5,
+     "pagesPerSessionPercentage": 3,
+     "Url": "/media/main"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 14,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 2,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 14,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 5,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "totalSessionCount": 2,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 3.5,
+     "Url": "/media/devotionals"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 5,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "totalSessionCount": 3,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 2,
+     "pagesPerSessionPercentage": 1.3333333333333333,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "totalSessionCount": 18,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 17,
+     "pagesPerSessionPercentage": 2.1666666666666665,
+     "Url": "/give"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 1,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "totalSessionCount": 33,
+     "totalBotSessionCount": 5,
+     "distinctUserCount": 29,
+     "pagesPerSessionPercentage": 2.393939393939394,
+     "Url": "/"
+    },
+    {
+     "totalSessionCount": 1,
+     "totalBotSessionCount": 0,
+     "distinctUserCount": 1,
+     "pagesPerSessionPercentage": 14,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  },
+  {
+   "metricName": "EngagementTime",
+   "information": [
+    {
+     "totalTime": 4,
+     "activeTime": 4,
+     "Url": "/media/media-library"
+    },
+    {
+     "totalTime": 24,
+     "activeTime": 24,
+     "Url": "/connect/connect"
+    },
+    {
+     "totalTime": 636,
+     "activeTime": 633,
+     "Url": "/media/media-library"
+    },
+    {
+     "totalTime": 0,
+     "activeTime": 0,
+     "Url": "/devotionals/can-i-disagree-with-someone-and-still-love-them"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/devotionals/expectations"
+    },
+    {
+     "totalTime": 3,
+     "activeTime": 3,
+     "Url": "/enough-grace-already/day-27"
+    },
+    {
+     "totalTime": 5,
+     "activeTime": 5,
+     "Url": "/community/community"
+    },
+    {
+     "totalTime": 2,
+     "activeTime": 2,
+     "Url": "/gcc"
+    },
+    {
+     "totalTime": 21,
+     "activeTime": 21,
+     "Url": "/about"
+    },
+    {
+     "totalTime": 575,
+     "activeTime": 355,
+     "Url": "/enough-grace-already/day-28"
+    },
+    {
+     "totalTime": 2,
+     "activeTime": 2,
+     "Url": "/devotionals/do-i-have-to-forgive-someone-that-hurt-me-deeply"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/devotionals/from-victim-to-victory"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/devotionals/if-im-forgiven-do-i-have-to-confess-my-sins"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/devotionals/enjoy-the-gift"
+    },
+    {
+     "totalTime": 3,
+     "activeTime": 3,
+     "Url": "/community/grace-life-preschool"
+    },
+    {
+     "totalTime": 2,
+     "activeTime": 1,
+     "Url": "/connect/ministries/life-groups"
+    },
+    {
+     "totalTime": 88,
+     "activeTime": 88,
+     "Url": "/devotionals/why-did-jesus-come-as-a-baby"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/devotionals/weakness-is-a-gift"
+    },
+    {
+     "totalTime": 15,
+     "activeTime": 15,
+     "Url": "/community/grace-christian-counseling"
+    },
+    {
+     "totalTime": 11,
+     "activeTime": 9,
+     "Url": "/events"
+    },
+    {
+     "totalTime": 253,
+     "activeTime": 147,
+     "Url": "/devotionals/why-did-jesus-say-its-better-to-give-than-to-receive"
+    },
+    {
+     "totalTime": 78,
+     "activeTime": 74,
+     "Url": "/staff"
+    },
+    {
+     "totalTime": 110,
+     "activeTime": 108,
+     "Url": "/media/main"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/devotionals/future-forgiveness"
+    },
+    {
+     "totalTime": 430,
+     "activeTime": 430,
+     "Url": "/devotionals/where-is-god-when-life-falls-apart"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/messages/buried-raised-and-fully-forgiven-colossians-2-13-14-47f49"
+    },
+    {
+     "totalTime": 19,
+     "activeTime": 19,
+     "Url": "/author/tim-chalas"
+    },
+    {
+     "totalTime": 18,
+     "activeTime": 18,
+     "Url": "/media/devotionals"
+    },
+    {
+     "totalTime": 5,
+     "activeTime": 5,
+     "Url": "/enough-grace-already/day-1"
+    },
+    {
+     "totalTime": 45,
+     "activeTime": 41,
+     "Url": "/connect/elective-hour"
+    },
+    {
+     "totalTime": 211,
+     "activeTime": 154,
+     "Url": "/give"
+    },
+    {
+     "totalTime": 40,
+     "activeTime": 40,
+     "Url": "/devotionals/why-do-i-still-live-with-fear-anxiety-if-god-loves-me"
+    },
+    {
+     "totalTime": 51,
+     "activeTime": 16,
+     "Url": "/"
+    },
+    {
+     "totalTime": 1,
+     "activeTime": 1,
+     "Url": "/sermon-topics/forgiveness"
+    }
+   ]
+  }
+ ]
+}
